@@ -6,9 +6,9 @@ impl Solution {
         let mut res = Vec::with_capacity(sz);
         let mut prefix = 1;
 
-        for i in 0..sz {
+        for num in &nums {
             res.push(prefix);
-            prefix *= nums[i];
+            prefix *= num;
         }
 
         prefix = 1;
