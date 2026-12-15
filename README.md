@@ -36,6 +36,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 ## Problems
 
 - [1: two sum](tests/lc_1_two_sum.rs)
+- [3: longest substring without repeating characters](tests/lc_3_longest_substring_without_repeating_characters.rs)
 - [11: container with most water](tests/lc_11_container_with_most_water.rs)
 - [15: 3sum](tests/lc_15_three_sum.rs)
 - [23: merge k sorted lists](tests/lc_23_merge_k_sorted_lists.rs)
