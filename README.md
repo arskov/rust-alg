@@ -36,6 +36,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 ## Problems
 
 - [1: two sum](tests/lc_1_two_sum.rs)
+- [15: 3sum](tests/lc_15_three_sum.rs)
 - [23: merge k sorted lists](tests/lc_23_merge_k_sorted_lists.rs)
 - [36: valid sudoku](tests/lc_36_valid_sudoku.rs)
 - [37: sudoku solver](tests/lc_37_sudoku_solver.rs)
