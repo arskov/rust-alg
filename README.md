@@ -42,6 +42,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 - [49: group anagrams](tests/lc_49_group_anagrams.rs)
 - [53: maximum subarray](tests/lc_53_maximum_subarray.rs)
 - [121: best time to buy and sell stock](tests/lc_121_best_time_to_buy_and_sell_stock.rs)
+- [125: valid palindrome](tests/lc_125_valid_palindrome.rs)
 - [128: longest consecutive sequence](tests/lc_128_longest_consecutive_sequence.rs)
 - [151: reverse words string](tests/lc_151_reverse_words_string.rs)
 - [217: contains duplicate](tests/lc_217_contains_duplicate.rs)
