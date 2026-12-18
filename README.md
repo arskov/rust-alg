@@ -44,6 +44,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 - [37: sudoku solver](tests/lc_37_sudoku_solver.rs)
 - [49: group anagrams](tests/lc_49_group_anagrams.rs)
 - [53: maximum subarray](tests/lc_53_maximum_subarray.rs)
+- [76: minimum window substring](tests/lc_76_minimum_window_substring.rs)
 - [121: best time to buy and sell stock](tests/lc_121_best_time_to_buy_and_sell_stock.rs)
 - [125: valid palindrome](tests/lc_125_valid_palindrome.rs)
 - [128: longest consecutive sequence](tests/lc_128_longest_consecutive_sequence.rs)
