@@ -50,6 +50,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 - [125: valid palindrome](tests/lc_125_valid_palindrome.rs)
 - [128: longest consecutive sequence](tests/lc_128_longest_consecutive_sequence.rs)
 - [151: reverse words string](tests/lc_151_reverse_words_string.rs)
+- [155: min stack](tests/lc_155_min_stack.rs)
 - [167: two sum II - input array is sorted](tests/lc_167_two_sum_ii.rs)
 - [209: minimum size subarray sum](tests/lc_209_minimum_size_subarray_sum.rs)
 - [217: contains duplicate](tests/lc_217_contains_duplicate.rs)
