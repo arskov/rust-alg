@@ -39,6 +39,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 - [3: longest substring without repeating characters](tests/lc_3_longest_substring_without_repeating_characters.rs)
 - [11: container with most water](tests/lc_11_container_with_most_water.rs)
 - [15: 3sum](tests/lc_15_three_sum.rs)
+- [20: valid parentheses](tests/lc_20_valid_parentheses.rs)
 - [23: merge k sorted lists](tests/lc_23_merge_k_sorted_lists.rs)
 - [36: valid sudoku](tests/lc_36_valid_sudoku.rs)
 - [37: sudoku solver](tests/lc_37_sudoku_solver.rs)
