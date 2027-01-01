@@ -61,6 +61,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 - [345: reverse vowels string](tests/lc_345_reverse_vowels_string.rs)
 - [347: top k frequent elements](tests/lc_347_top_k_frequent_elements.rs)
 - [424: longest repeating character replacement](tests/lc_424_longest_repeating_character_replacement.rs)
+- [496: next greater element I](tests/lc_496_next_greater_element_i.rs)
 - [567: permutation in string](tests/lc_567_permutation_in_string.rs)
 - [605: can place flowers](tests/lc_605_can_place_flowers.rs)
 - [713: subarray product less than k](tests/lc_713_subarray_product_less_than_k.rs)
