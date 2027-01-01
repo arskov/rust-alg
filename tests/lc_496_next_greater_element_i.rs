@@ -5,21 +5,17 @@ struct Solution;
 impl Solution {
     pub fn next_greater_element(nums1: Vec<i32>, nums2: Vec<i32>) -> Vec<i32> {
         let mut stack = Vec::with_capacity(nums2.len());
-        let mut mapping = HashMap::new();
-        for (i, &n) in nums2.iter().enumerate() {
-            while !stack.is_empty() && n > nums2[*stack.last().unwrap()] {
-                let idx = stack.pop().unwrap();
-                mapping.insert(nums2[idx], n);
+        let mut mapping = HashMap::with_capacity(nums2.len());
+        for n in nums2 {
+            while let Some(v) = stack.pop_if(|&mut v| n > v) {
+                mapping.insert(v, n);
             }
-            stack.push(i);
+            stack.push(n);
         }
-        let mut res = vec![-1; nums1.len()];
-        for (i, n) in nums1.iter().enumerate() {
-            if let Some(&next) = mapping.get(n) {
-                res[i] = next;
-            }
-        }
-        res
+        nums1
+            .iter()
+            .map(|n| mapping.get(n).copied().unwrap_or(-1))
+            .collect()
     }
 }
 
