@@ -49,6 +49,7 @@ Each file has its own namespace, so `Solution` and helper names can be reused. W
 - [121: best time to buy and sell stock](tests/lc_121_best_time_to_buy_and_sell_stock.rs)
 - [125: valid palindrome](tests/lc_125_valid_palindrome.rs)
 - [128: longest consecutive sequence](tests/lc_128_longest_consecutive_sequence.rs)
+- [150: evaluate reverse polish notation](tests/lc_150_evaluate_reverse_polish_notation.rs)
 - [151: reverse words string](tests/lc_151_reverse_words_string.rs)
 - [155: min stack](tests/lc_155_min_stack.rs)
 - [167: two sum II - input array is sorted](tests/lc_167_two_sum_ii.rs)
